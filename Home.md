@@ -1,4 +1,3 @@
-* [Home](https://github.com/lechen26/test/wiki/Home)
 * [HowTos](https://github.com/lechen26/test/wiki/HowTos)
   * [Tutorial mode](https://github.com/lechen26/test/wiki/HowTo%3A-Tutorial-mode)
   * [Init mode](https://github.com/lechen26/test/wiki/HowTo%3A-Init-mode)
