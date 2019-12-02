@@ -1,0 +1,5 @@
+* [HowTos](https://github.com/lechen26/test/wiki/HowTos)
+  * [Tutorial mode](https://github.com/lechen26/test/wiki/HowTo%3A-Tutorial-mode)
+  * [Init mode](https://github.com/lechen26/test/wiki/HowTo%3A-Init-mode)
+  * [Command line modifiers](https://github.com/lechen26/test/wiki/HowTo%3A-Command-line-modifiers)
+* [Roadmap](https://github.com/lechen26/test/wiki/Roadmap)
